@@ -1,0 +1,14 @@
+{
+  "name": "agent-testing-tool",
+  "version": "1.0.0",
+  "description": "智能体测试工具",
+  "scripts": {
+    "test": "cd tests && node api.test.js",
+    "test:server": "cd server && npm run dev",
+    "test:client": "cd client && npm run dev",
+    "dev": "echo '请分别运行 npm run test:server 和 npm run test:client'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

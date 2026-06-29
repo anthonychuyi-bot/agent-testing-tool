@@ -1,0 +1,9 @@
+{
+  "name": "agent-testing-tool-tests",
+  "version": "1.0.0",
+  "description": "API tests for Agent Testing Tool",
+  "scripts": {
+    "test": "node api.test.js",
+    "test:watch": "node --watch api.test.js"
+  }
+}

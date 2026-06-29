@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Database / runtime data — never commit
+*.sqlite
+*.sqlite3
+uploads/
+backups/
+
+# Logs
+*.log
+*.err
+logs/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
